@@ -1,0 +1,7 @@
+country_production,min(total_views),min(popularity_score)
+Japan,1149,0.03
+France,1273,0.01
+Spain,1401,0.02
+Germany,1687,0
+"South Korea",1725,0
+USA,1965,0.03
